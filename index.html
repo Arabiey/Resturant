@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites Resturant</title>
+</head>
+
+<body>
+    <style>
+        body {
+            margin: 0%;
+        }
+    </style>
+    <nav style="display: flex; align-items: center; gap: 20px; padding: 15px 20px; background-color: #8b2500;">
+        <span style="font-size: 22px; font-weight: bold; color: rgb(249, 219, 66);">Tasty bites</span>
+        <a href="#home" style="color: white; text-decoration: none;">Home</a>
+        <a href="#menu" style="color: white; text-decoration: none;">Menu</a>
+        <a href="#location" style="color: white; text-decoration: none;">Location</a>
+        <a href="#contact" style="color: white; text-decoration: none;">Contact Us</a>
+    </nav>
+    <header id="home"
+        style="text-align: center; padding: 100px 20px; color: white; background-color: orangered; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)), url(resturant.jpg); background-size: auto; background-position: center;">
+        <h1>Welcome to Tasty Bites</h1>
+        <p>Fresh, delicious meals made with love</p>
+    </header>
+
+    <section id="menu" style="max-width: 900px; margin: 0; padding: 20px;">
+        <h2 style="color: red;">Dishes</h2>
+        <div style="display: flex; gap: 20px;">
+            <div
+                style="flex: 200px; background-color: maroon; border: 1px solid #ddd; border-radius: 8px; padding: 20px; text-align: center; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url(jollof.jpg); background-position: center; background-size: auto;">
+                <div style="font-size: 45px;">🍛</div>
+                <h3 style="color: white;">Jollof Rice</h3>
+                <p style="font-weight: bold; color: white;">N2,500</p>
+            </div>
+            <div
+                style="flex: 200px; background-color: burlywood; border: 5px solid #ddd; border-radius: 8px; padding: 20px; text-align: center; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url(suya.jpg); background-position: center; background-size: auto;">
+                <div style="font-size: 45px;">🍢</div>
+                <h3 style="color: white;">Suya</h3>
+                <p style="font-weight: bold; color: white;">N1,500</p>
+            </div>
+            <div
+                style="flex: 200px; background-color: rgb(123, 61, 61); border: 1px solid #ddd; border-radius: 8px; padding: 20px; text-align: center; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url(chicken.jpg); background-position: center; background-size: auto;">
+                <div style="font-size: 45px;">🍗</div>
+                <h3 style="color: white;">Grilled Chicken</h3>
+                <p style="font-weight: bold; color: white;">N4,500</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>Where You Can Find Us</h2>
+        <iframe src="https://www.google.com/maps?q=Kaduna,Nigeria&output=embed"
+            style="width: 100%; height: 320px; border: 2px solid #ddd; border-radius: 8px;"></iframe>
+    </section>
+
+    <section id="contact" style="max-width: 900px; margin: 0; padding: 20px;">
+        <h2>Contact Us</h2>
+         <form>
+        <input type="email" placeholder="Your Email" style="padding: 10px; border-radius: 5px; font-size: 15px; display: block;"><br>
+        <textarea rows="5" placeholder="Your Message" style="padding: 10px; border-radius: 5px; font-size: 16px;"></textarea><br>
+        <button type="submit" style="align-self: flex-end;">Send</button>
+        </form>
+
+    </section>
+
+</body>
+
+</html>
